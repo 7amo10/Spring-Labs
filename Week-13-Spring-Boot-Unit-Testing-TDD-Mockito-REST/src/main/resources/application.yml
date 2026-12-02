@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: week-13-spring-boot-unit-testing-tdd-mockito-rest
+  datasource:
+    url: jdbc:h2:mem:apexacademy_db;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+
+info:
+  app:
+    name: ApexAcademy Ledger
+    description: Enterprise Academic Grading and Testing Engine
+    version: 1.0.0
+  academy:
+    department: Computer Science & Applied Mathematics
