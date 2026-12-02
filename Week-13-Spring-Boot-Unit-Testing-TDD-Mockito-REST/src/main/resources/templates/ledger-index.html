@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>ApexAcademy Ledger</title></head>
+<body>
+<h1>ApexAcademy Scholar Ledger</h1>
+<ul>
+    <li th:each="s : ${scholars}" th:text="${s.firstName + ' ' + s.lastName}">Scholar</li>
+</ul>
+</body>
+</html>
